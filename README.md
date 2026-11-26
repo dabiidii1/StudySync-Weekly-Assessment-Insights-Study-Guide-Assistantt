@@ -1,22 +1,16 @@
-# Project_Template_ComputerScience2
+# 📊 StudySync: Weekly Assessment Insights & Study Guide Assistant
 
-# 📊 Data Insights Dashboard Project
-
-This repository serves as a STARTER TEMPLATE for the Yearlong Programming Project.
+StudySync is a Python-based Data Insights Dashboard built for Computer Science 2 to help students track weekly quizzes, exams, and performance tasks, spot heavy workload subjects, and review structured study guides before deadlines.
 
 ## 📂 Repository Structure
-- `/data` → Contains sample JSON datasets you can choose from.
-- `/docs` → Place your project proposal and related documentation here.
-- `README.md` → Basic introduction to your project.
+* `/data/assessments.json` — Weekly assessment dataset containing subjects, types, due dates, difficulty ratings, completion status, and review topics.
+* `/docs/proposal_template.md` — Full project proposal, objectives, planned features, and program logic plan.
+* `README.md` — Project overview and setup guide.
 
-## Instructions:
-1. Choose a dataset from the `/data` folder (e.g., students.json, sales.json, movies.json, etc.).
-2. Write your Project Proposal using the provided template (`/docs/proposal_template.md`).
-3. Update this `README.md` to describe your project idea.
-4. Commit and push your changes to GitHub.
-
-##  Getting Started
-- Fork or clone this repository.
-- Open the datasets in the `/data` folder to explore the contents.
-- Follow the proposal template to draft your plan.
+## ⚙️ Key Features
+1. **Weekly Workload Summary:** Displays total assessments, completed vs. pending counts, completion rate, and the subject with the heaviest workload.
+2. **Filter & Search Assessments:** Filters tasks by subject, assessment type (Quiz, Exam, Performance Task), or status.
+3. **Smart Deadline Reminders:** Flags overdue assessments and tasks due within the next 3 days, sorted by earliest due date.
+4. **Study Guide Generator:** Generates a quick review guide with key topics and preparation tips for any selected assessment.
+5. **Progress & Status Updater:** Marks assessments as `Completed` and saves changes back to `assessments.json`.
 
